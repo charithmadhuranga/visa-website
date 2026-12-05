@@ -12,7 +12,7 @@
 
     const SITE = {
         name: 'Lanka Global Access',
-        tagline: 'Study Abroad & Student Visa Experts',
+        tagline: 'Study Abroad & Visa Experts',
         phone: '+94 71 722 5223',
         phoneHref: 'tel:+94717225223',
         whatsapp: 'https://wa.me/94717225223?text=Hi%20LankaGlobalAccess%2C%20I%20have%20a%20question%20about%20your%20Visa',
@@ -122,7 +122,7 @@
             <nav class="w-full max-w-none px-6 py-4">
                 <div class="flex items-center justify-between">
                     <a href="${navHref('index.html')}" class="flex items-center shrink-0">
-                        <img src="${ROOT}images/logo-navy.png" alt="${SITE.name}" class="h-12 md:h-14 logo-navy" loading="eager">
+                        <img src="${ROOT}images/logo.svg" alt="${SITE.name}" width="56" height="56" class="h-12 w-12 md:h-14 md:w-14 logo-navy" loading="eager">
                         <div class="brand-details hidden md:block lg:hidden min-[1400px]:block ml-3">
                             <span class="block text-xl md:text-2xl font-bold text-gray-800 whitespace-nowrap">${SITE.name}</span>
                             <span class="block text-sm text-gray-600 whitespace-nowrap">${SITE.tagline}</span>
@@ -138,7 +138,7 @@
             </nav>
             <div class="lg:hidden fixed top-0 left-0 w-full h-screen bg-white shadow-2xl translate-x-full transition-transform duration-300 z-50 overflow-y-auto" id="mobile-menu">
                 <div class="flex justify-between items-center p-6 border-b bg-white sticky top-0">
-                    <img src="${ROOT}images/logo-navy.png" alt="${SITE.name}" class="h-10 logo-navy">
+                    <img src="${ROOT}images/logo.svg" alt="${SITE.name}" width="40" height="40" class="h-10 w-10 logo-navy">
                     <button id="close-menu" class="text-[#3B4453] hover:text-[#C9A45C] transition-colors" aria-label="Close menu">
                         <i class="fas fa-times text-2xl"></i>
                     </button>
@@ -161,7 +161,7 @@
                 <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
                     <div class="md:col-span-1">
                         <div class="flex items-center gap-3 mb-4">
-                            <img src="${ROOT}images/logo-navy.png" alt="${SITE.name}" class="h-11 w-11 shrink-0 logo-navy" loading="lazy">
+                            <img src="${ROOT}images/logo.svg" alt="${SITE.name}" width="44" height="44" class="h-11 w-11 shrink-0 logo-navy ring-1 ring-white/15" loading="lazy">
                             <div class="min-w-0">
                                 <h3 class="text-lg font-bold leading-tight">${SITE.name}</h3>
                                 <p class="text-xs text-[#C7CEDA] leading-snug">${SITE.tagline}</p>

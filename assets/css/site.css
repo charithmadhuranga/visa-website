@@ -49,9 +49,9 @@ body {
     -webkit-text-fill-color: transparent;
 }
 
-/* Logo styling for circular logos */
+/* Logo: rounded-square navy tile (corners are part of images/logo.svg) */
 .logo-navy, .logo-white {
-    border-radius: 50%;
+    border-radius: 22%;
     object-fit: contain;
 }
 
