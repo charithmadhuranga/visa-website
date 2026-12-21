@@ -35,7 +35,7 @@ const ORG = {
         addressRegion: 'Western Province',
         addressCountry: 'LK',
       },
-      geo: { '@type': 'GeoCoordinates', latitude: 6.8721, longitude: 79.8836 },
+      geo: { '@type': 'GeoCoordinates', latitude: 6.862625, longitude: 79.902129 },
       openingHoursSpecification: {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: [
