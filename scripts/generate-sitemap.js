@@ -41,6 +41,7 @@ const STATIC_PAGES = [
   ['/about/why-choose-us.html', '0.70', 'monthly', '2026-10-22'],
   ['/about/testimonials.html', '0.70', 'monthly', '2026-10-22'],
   ['/contact.html', '0.80', 'monthly', '2026-10-22'],
+  ['/privacy-policy.html', '0.30', 'yearly', '2026-12-25'],
 ];
 
 /* Load data for generated pages */
@@ -120,6 +121,7 @@ const LINKS = [
   ['Why Choose Us', '/about/why-choose-us.html', 3],
   ['Testimonials', '/about/testimonials.html', 3],
   ['Contact', '/contact.html', 2],
+  ['Privacy Policy', '/privacy-policy.html', 2],
 ];
 
 const items = LINKS.map(([label, loc, depth]) => {

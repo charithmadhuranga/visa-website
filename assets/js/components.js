@@ -222,7 +222,7 @@
                 </div>
 
                 <div class="border-t border-gray-700 mt-6 pt-8 text-center">
-                    <p class="text-[#C7CEDA]">&copy; ${new Date().getFullYear()} ${SITE.name}. All rights reserved.</p>
+                    <p class="text-[#C7CEDA]">&copy; ${new Date().getFullYear()} ${SITE.name}. All rights reserved. <span aria-hidden="true" class="mx-2">·</span><a href="${navHref('privacy-policy.html')}" class="underline hover:text-[#C9A45C] transition-colors">Privacy Policy</a></p>
                 </div>
             </div>
         </footer>

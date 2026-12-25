@@ -194,6 +194,13 @@ const PAGES = {
     keywords: 'contact student visa consultant Sri Lanka, LGA Visa Nugegoda',
     canonical: '/contact.html',
   },
+  'privacy-policy.html': {
+    title: 'Privacy Policy | Lanka Global Access',
+    description:
+      'How Lanka Global Access (LGA Visa) collects, uses and protects personal information on lgavisa.com and in the LGA staff CRM.',
+    keywords: 'LGA Visa privacy policy, Lanka Global Access privacy',
+    canonical: '/privacy-policy.html',
+  },
   'sitemap.html': {
     title: 'Site Map | Lanka Global Access',
     description:
